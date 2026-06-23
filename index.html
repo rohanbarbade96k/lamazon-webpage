@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<a href="product.html">
+
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Lamazon - Online Shopping</title>
+        <link rel="stylesheet" href="style.css">
+
+        <link rel="stylesheet" href="style.css">
+
+</a>
+
+
+</head>
+<a href="product.html">
+    <img src="images/phone.jpg">
+</a>
+
+<script src="app.js"></script>
+</body>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Lamazon</div>
+        <a href="wishlist.html" class="btn">
+            ❤️ Wishlist
+        </a>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search products...">
+        </div>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="btn">Login</a>
+
+            <button id="darkModeBtn" class="btn">
+                🌙 Dark Mode
+            </button>
+
+            <div class="cart">
+                🛒 <span id="cartCount">0</span>
+            </div>
+
+            <div class="cart">
+                ❤️ <span id="wishlistCount">0</span>
+            </div>
+        </div>
+        <span id="userBox"></span>
+        <button onclick="logout()">Logout</button>
+        <span id="userBox"></span>
+
+    </nav>
+
+    <!-- Hero Slider -->
+    <section class="slider">
+
+        <div class="slide active">
+            <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?w=1400" alt="">
+            <div class="slide-text">
+                <h1>Welcome To Lamazon</h1>
+                <p>India's Fast Growing Online Store</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=1400" alt="">
+            <div class="slide-text">
+                <h1>Fashion Sale</h1>
+                <p>Up To 70% Off</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1400" alt="">
+            <div class="slide-text">
+                <h1>Latest Electronics</h1>
+                <p>Best Deals Everyday</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+
+        <div class="category">📱 Electronics</div>
+        <div class="category">👕 Fashion</div>
+        <div class="category">📚 Books</div>
+        <div class="category">⌚ Watches</div>
+
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="productContainer">
+
+
+
+        <section class="products" id="productContainer">
+        </section>
+        <div class="product-card">
+
+            <a href="product.html">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500" alt="Smartphone">
+            </a>
+
+            <a href="product.html" style="text-decoration:none; color:black;">
+                <h3>Smartphone</h3>
+            </a>
+
+            <p>₹15,999</p>
+
+            <button onclick="addToCart()">
+                Add To Cart
+            </button>
+
+            <button class="wishlist-btn" onclick="addToWishlist('Smartphone')">
+                ❤️ Wishlist
+            </button>
+
+        </div>
+
+        <div class="product-card"><a href="shoes.html">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500">
+
+                <a href="shoes.html" style="text-decoration:none; color:black;">
+                    <h3>Shoes</h3>
+                </a>
+
+
+                <p>₹2,499</p>
+                <button onclick="addToCart()">
+                    Add To Cart
+                </button>
+
+
+                <button class="wishlist-btn" onclick="addToWishlist('Smartphone')">
+                    ❤️ Wishlist
+                </button>
+        </div>
+
+        <div class="product-card"><a href="watch.html">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500">
+
+
+                <a href="watch.html" style="text-decoration:none; color:black;">
+                    <h3>Watch</h3>
+                </a>
+
+                <p>₹1,999</p>
+                <button onclick="addToCart()">
+                    Add To Cart
+                </button>
+
+
+                <button class="wishlist-btn" onclick="addToWishlist('Smartphone')">
+                    ❤️ Wishlist
+                </button>
+        </div>
+
+        <div class="product-card"><a href="headphone.html">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500">
+
+                <a href="headphone.html" style="text-decoration:none; color:black;">
+                    <h3>Headphones</h3>
+
+                </a>
+                <p>₹3,999</p>
+                <button onclick="addToCart()">
+                    Add To Cart
+                </button>
+
+
+                <button class="wishlist-btn" onclick="addToWishlist('Smartphone')">
+                    ❤️ Wishlist
+                </button>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h2>Lamazon</h2>
+            <p>Your Trusted Online Shopping Partner</p>
+
+            <p>
+                © 2026 Lamazon. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

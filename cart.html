@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lamazon Cart</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+        }
+
+        .navbar {
+            background: #131921;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            color: #ff9900;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .cart-box {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .item-name {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .price {
+            color: green;
+            font-size: 18px;
+        }
+
+        .summary {
+            margin-top: 25px;
+            text-align: right;
+        }
+
+        .summary h2 {
+            margin-bottom: 15px;
+        }
+
+        .checkout-btn {
+            background: #ff9900;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .checkout-btn:hover {
+            background: #e68a00;
+        }
+
+        .home-btn {
+            display: inline-block;
+            margin-top: 15px;
+            text-decoration: none;
+            color: #0066c0;
+        }
+
+        footer {
+            text-align: center;
+            background: #131921;
+            color: white;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media(max-width:768px) {
+            .cart-item {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+
+            .summary {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Lamazon</div>
+        <h3>Shopping Cart</h3>
+    </nav>
+
+    <div class="container">
+
+        <div class="cart-box">
+
+            <h2>Your Cart</h2>
+
+            <div class="cart-item">
+                <div class="item-name">Smartphone</div>
+                <div class="price">₹15,999</div>
+            </div>
+
+            <div class="cart-item">
+                <div class="item-name">Headphones</div>
+                <div class="price">₹3,999</div>
+            </div>
+
+            <div class="cart-item">
+                <div class="item-name">Watch</div>
+                <div class="price">₹1,999</div>
+            </div>
+
+            <div class="summary">
+                <h2>Total: 21,000</h2>
+
+                <button class="checkout-btn" onclick="window.location.href='checkout.html'">
+                    Proceed to Checkout
+                </button>
+
+                <br>
+
+                <a href="index.html" class="home-btn">
+                    ← Continue Shopping
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 Lamazon. All Rights Reserved.
+    </footer>
+
+</body>
+
+</html>

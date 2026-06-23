@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Lamazon Wishlist</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 30px;
+            background: #f5f5f5;
+        }
+
+        h1 {
+            color: #e91e63;
+        }
+
+        #list {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>❤️ My Wishlist</h1>
+
+    <div id="list"></div>
+
+
+
+</body>
+
+
+
+</html>
+<script>
+    let wishlist =
+        JSON.parse(localStorage.getItem("wishlist")) || [];
+
+    let list =
+        document.getElementById("list");
+
+    if (wishlist.length === 0) {
+
+        list.innerHTML =
+            "<h3>Your wishlist is empty ❤️</h3>";
+
+    } else {
+
+        wishlist.forEach(function (item) {
+
+            let product =
+                document.createElement("p");
+
+            product.innerHTML =
+                "❤️ " + item;
+
+            list.appendChild(product);
+
+        });
+
+    }
+</script>

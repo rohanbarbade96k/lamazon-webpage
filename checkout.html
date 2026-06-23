@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lamazon Checkout</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+        }
+
+        .navbar {
+            background: #131921;
+            color: white;
+            padding: 15px 30px;
+        }
+
+        .logo {
+            color: #ff9900;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input,
+        textarea,
+        select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .order-summary {
+            background: #f8f8f8;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+
+        .order-summary h3 {
+            margin-bottom: 10px;
+        }
+
+        .place-order {
+            width: 100%;
+            background: #ff9900;
+            color: white;
+            border: none;
+            padding: 14px;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .place-order:hover {
+            background: #e68a00;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 15px;
+            text-decoration: none;
+            color: #0066c0;
+        }
+
+        footer {
+            text-align: center;
+            background: #131921;
+            color: white;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="logo">Lamazon</div>
+    </div>
+
+    <div class="container">
+
+        <h2>Checkout</h2>
+
+        <form id="checkoutForm">
+
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>Mobile Number</label>
+                <input type="tel" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" required>
+            </div>
+
+            <div class="form-group">
+                <label>Delivery Address</label>
+                <textarea rows="4" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Payment Method</label>
+                <select required>
+                    <option>Cash on Delivery</option>
+                    <option>UPI</option>
+                    <option>Debit Card</option>
+                    <option>Credit Card</option>
+                    <option>Net Banking</option>
+                </select>
+            </div>
+
+            <div class="order-summary">
+                <h3>Order Summary</h3>
+                <p>Items: 3</p>
+                <p>Total Amount: ₹21,997</p>
+            </div>
+
+            <button type="submit" class="place-order">
+                Place Order
+            </button>
+
+        </form>
+
+        <a href="cart.html" class="back-link">
+            ← Back to Cart
+        </a>
+
+    </div>
+
+    <footer>
+        © 2026 Lamazon. All Rights Reserved.
+    </footer>
+
+    <script>
+        document.getElementById("checkoutForm")
+            .addEventListener("submit", function (e) {
+
+                e.preventDefault();
+
+                alert("🎉 Order Placed Successfully!");
+
+                window.location.href = "index.html";
+
+            });
+    </script>
+
+</body>
+
+</html>

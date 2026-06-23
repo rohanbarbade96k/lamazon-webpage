@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Lamazon Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🛠 Lamazon Admin Panel</h1>
+
+    <div id="adminLogin">
+        <input id="adminUser" placeholder="Username">
+        <input id="adminPass" type="password" placeholder="Password">
+        <button onclick="adminLogin()">Login</button>
+    </div>
+
+    <div id="adminPanel" style="display:none;">
+
+        <h2>Add Product</h2>
+
+        <input id="pName" placeholder="Product Name">
+        <input id="pPrice" placeholder="Price">
+        <input id="pImage" placeholder="Image URL">
+
+        <button onclick="addProduct()">Add Product</button>
+
+        <h2>Products List</h2>
+        <div id="productList"></div>
+        <a href="index.html" class="home-link">
+
+    </div>
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>
